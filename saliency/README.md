@@ -109,6 +109,14 @@ From the repository root, after installing the dependencies:
 python -m unittest discover -s saliency/tests -v
 ```
 
+## MIT/Tübingen leaderboards
+
+Returned scores and provenance are in [BENCHMARK_RESULTS.md](BENCHMARK_RESULTS.md).
+
+- [MIT300](https://saliency.tuebingen.ai/results.html)
+- [CAT2000](https://saliency.tuebingen.ai/results_CAT2000.html)
+- [COCO-Freeview](https://saliency.tuebingen.ai/results_COCO-Freeview.html)
+
 ## Dependencies
 
 ```bash

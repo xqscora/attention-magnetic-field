@@ -9,6 +9,7 @@ compared as successive measurements of the same test set.
 | MIT300 | MFA (original) | 0.79257 | 0.61391 | 1.13355 | 0.44071 | 1.04403 | 0.43762 |
 | MIT300 | MFA v2 | 0.80646 | 0.57871 | 1.25499 | 0.49557 | 0.94256 | 0.46895 |
 | CAT2000 | MFA v2 | 0.84555 | 0.54580 | 1.54283 | 0.63400 | 0.71585 | 0.53248 |
+| COCO-Freeview | MFA v2 | 0.81863 | 0.57120 | 1.30869 | 0.50989 | 1.00321 | 0.44244 |
 
 ## Provenance and naming
 
@@ -23,6 +24,13 @@ compared as successive measurements of the same test set.
   [official CAT2000 leaderboard](https://saliency.tuebingen.ai/results_CAT2000.html).
   The submitted archive contains 2,000 maps and has SHA-256
   `3ac0eb54944f49f832af152fa95d6f82cf8fd78cd68db76e8ef4a2def98bfb8f`.
+- The COCO-Freeview scores were returned on November 10, 2026. Public listing
+  as `MFA v2`, with the same code and preprint details as MIT300 and CAT2000,
+  was requested the same day. The
+  [COCO-Freeview leaderboard](https://saliency.tuebingen.ai/results_COCO-Freeview.html)
+  is the board; the MFA v2 row is not assumed to be visible until the
+  administrator publishes it. Internal reference:
+  `submissions/2026-11-09_MFA_v2_COCO-Freeview`.
 - The submitted CAT2000 archive matches its saved local submission folder
   exactly. A reproduction using the current code and a uniform max-640-pixel
   path matched 1,717/2,000 maps pixel-for-pixel; spot checks show that some

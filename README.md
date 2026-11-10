@@ -45,6 +45,12 @@ and [official benchmark results](saliency/BENCHMARK_RESULTS.md). It predicts hum
 fixation locations using handcrafted features and an explicitly configured
 center prior; it does not train a deep network.
 
+Official MIT/Tübingen leaderboards:
+
+- [MIT300](https://saliency.tuebingen.ai/results.html), entries `MFA` and `MFA v2`
+- [CAT2000](https://saliency.tuebingen.ai/results_CAT2000.html), entry `MFA v2`
+- [COCO-Freeview](https://saliency.tuebingen.ai/results_COCO-Freeview.html); scores were returned on November 10, 2026 and public listing was requested the same day, so the row may not be visible yet
+
 ## Experiments
 
 Three pre-registered behavioral experiments testing MFA's core predictions, built with [jsPsych 7.3.4](https://www.jspsych.org/):
